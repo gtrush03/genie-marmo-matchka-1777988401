@@ -1,0 +1,12 @@
+{
+  "site": {
+    "assets": [
+      {"role": "hero", "prompt": "extreme close-up product still of a matte black cylindrical tea tin standing upright on a dark mossy green surface #0e1410, the lid is a struck wooden match with a glowing orange-red ember tip #ff5a1f casting warm rim light, fine wisp of smoke curling upward, a small pile of vivid chartreuse matcha powder #c4f250 at the base of the tin, dramatic single-source side lighting, deep shadows, shallow depth of field, ultra-sharp macro detail on powder texture, cinematic, no text, no logos, no people, no hands"},
+      {"role": "section-1", "prompt": "overhead flat-lay macro of bright chartreuse matcha powder #c4f250 mounded on dark slate #0e1410, a single unlit wooden match laid diagonally across the mound, hairline of orange #ff5a1f from a distant unseen flame, moody low-key lighting, fine grain dust suspended in a single shaft of light, no text, no logos, no people"},
+      {"role": "section-2", "prompt": "documentary macro photograph of a single wooden match at the exact instant of ignition, sulfur head bursting into orange #ff5a1f flame, sparks frozen mid-air, near-black background #0e1410, faint chartreuse #c4f250 reflection on the matchstick, hyper-detailed, cinematic single-source light, no text, no logos, no people"},
+      {"role": "signature-product", "prompt": "studio product still of a matte black tea tin photographed three-quarter angle on a dark green concrete surface #0e1410, debossed letter K in chartreuse foil #c4f250 on the front, tiny orange #ff5a1f match-tip motif beside it, soft top-down studio light, crisp shadow, premium minimalist packaging design, no readable text other than the single letter K, no other logos, no people"},
+      {"role": "background-texture", "prompt": "abstract macro texture of charred matchstick tips and scattered chartreuse matcha dust on dark surface #0e1410, high-contrast, painterly, almost monochrome with chartreuse #c4f250 and orange ember #ff5a1f highlights, no text, no logos, no people"},
+      {"role": "detail", "prompt": "extreme macro of a single bamboo whisk prong tipped with vivid chartreuse matcha foam #c4f250, near-black background #0e1410, single warm orange rim light #ff5a1f suggesting a nearby flame, ultra-sharp, cinematic, no text, no logos, no people"}
+    ]
+  }
+}
